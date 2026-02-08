@@ -1,5 +1,7 @@
 #include "../include/httpService.hpp"
 
+using namespace TrainEsp;
+
 HttpService::HttpService()
 {
     HelloWorldFromHttp();

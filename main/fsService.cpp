@@ -9,6 +9,8 @@
 
 static const char *TAG = "fs_service";
 
+using namespace TrainEsp;
+
 FsService::FsService() {}
 FsService::~FsService() {}
 

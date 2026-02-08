@@ -1,5 +1,7 @@
 #include "../include/checkSpec.hpp"
 
+using namespace TrainEsp;
+
 void CheckSpec::checkChip() {
     /* Print chip information */
     esp_chip_info_t chip_info;
@@ -25,4 +27,10 @@ void CheckSpec::checkChip() {
            (chip_info.features & CHIP_FEATURE_EMB_FLASH) ? "embedded" : "external");
 
     printf("Minimum free heap size: %" PRIu32 " bytes\n", esp_get_minimum_free_heap_size());    
+}
+
+void CheckSpec::testLooping(int count) {
+    for (int i = 0; i < count; i++) {
+        printf("Loop %d\n", i);
+    }
 }

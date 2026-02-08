@@ -11,10 +11,13 @@ using std::cout;
 using std::endl;
 using namespace std;
 
-class CheckSpec {
-    public:
-        CheckSpec(){ checkChip();};
-        ~CheckSpec(){ printf("Close check");};
-    private:
-        void checkChip();
-};
+namespace TrainEsp {
+    class CheckSpec {
+        public:
+            CheckSpec(){ checkChip();};
+            void testLooping(int count);
+            ~CheckSpec(){ printf("Close check");};
+        private:
+            void checkChip();
+    };
+}

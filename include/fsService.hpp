@@ -10,21 +10,23 @@ struct FileInfo {
     size_t size;
 };
 
-class FsService {
-public:
-    FsService();
-    ~FsService();
+namespace TrainEsp {
+    class FsService {
+        public:
+            FsService();
+            ~FsService();
 
-    esp_err_t mount();
-    esp_err_t format();
-    
-    std::string readFile(const std::string& path);
-    esp_err_t writeFile(const std::string& path, const std::string& data);
-    std::vector<FileInfo> listFiles();
-    
-    // Helper to get total/used space
-    size_t getTotalSpace();
-    size_t getUsedSpace();
-};
+            esp_err_t mount();
+            esp_err_t format();
+            
+            std::string readFile(const std::string& path);
+            esp_err_t writeFile(const std::string& path, const std::string& data);
+            std::vector<FileInfo> listFiles();
+            
+            // Helper to get total/used space
+            size_t getTotalSpace();
+            size_t getUsedSpace();
+        };
 
+}
 #endif // FS_SERVICE_HPP
